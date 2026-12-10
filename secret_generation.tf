@@ -1,13 +1,25 @@
 terraform {
   required_providers {
+    external = {
+      source  = "hashicorp/external"
+      version = ">= 2.0.0, <= 2.4.2"
+    }
+    null = {
+      source  = "hashicorp/null"
+      version = ">= 3.0.0, <= 3.3.2"
+    }
+    time = {
+      source  = "hashicorp/time"
+      version = ">= 0.9.0, <= 0.14.2"
+    }
     azuread = {
       source  = "hashicorp/azuread"
-      version = "~> 2"
+      version = ">= 2.0.0, <= 2.53.1"
     }
 
     azurerm = {
       source  = "hashicorp/azurerm"
-      version = "~> 3"
+      version = ">= 3.0.0, <= 3.117.1"
     }
   }
 }
